@@ -1,0 +1,2 @@
+Responsibilities: This could be a list of job responsibilities, such as "Manage team projects", "Develop software solutions", etc.
+Qualifications: This could be a list of required qualifications, such as "Bachelor's degree in Computer Science", "Experience with Python programming language", etc.

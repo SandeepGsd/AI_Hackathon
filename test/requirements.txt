@@ -1,0 +1,6 @@
+transformers
+sentence-transformers
+torch
+pdfplumber
+pandas
+scikit-learn

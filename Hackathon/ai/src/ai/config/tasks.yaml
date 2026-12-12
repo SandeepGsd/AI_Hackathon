@@ -1,0 +1,9 @@
+jd_analyst_task:
+  description: >
+    using the csv tool, extract responibilities and skills from second row
+  expected_output: >
+    list of core job requirements and skills separately for each row
+    print them in the output file
+  agent: jd_analyst
+
+
